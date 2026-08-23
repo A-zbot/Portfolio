@@ -1,5 +1,7 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,36 +9,45 @@
     <title>Garvita Agarwal | AI/ML Developer</title>
 
     <meta name="description"
-          content="Garvita Agarwal - Developer, AI/ML enthusiast and software developer.">
+          content="Garvita Agarwal — AI/ML enthusiast and software developer.">
 
     <link rel="stylesheet" href="style.css">
 
-    <!-- Google Font -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
           rel="stylesheet">
 
-    <!-- Icons -->
     <link rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 
 <body>
 
+<!-- ================= BACKGROUND ================= -->
+
+<div class="background-grid"></div>
+<div class="orb orb-one"></div>
+<div class="orb orb-two"></div>
+
+<div id="particles"></div>
+
+
 <!-- ================= NAVBAR ================= -->
 
 <header class="navbar">
 
-    <div class="logo">
+    <a href="#home" class="logo">
         G<span>.</span>
-    </div>
+    </a>
 
     <nav id="navMenu">
-        <a href="#home">Home</a>
+
+        <a href="#home" class="active">Home</a>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#journey">Journey</a>
         <a href="#contact">Contact</a>
+
     </nav>
 
     <button class="menu-btn" id="menuBtn">
@@ -52,36 +63,53 @@
 
     <div class="hero-content">
 
-        <p class="eyebrow">
-            <span></span> AVAILABLE FOR OPPORTUNITIES
-        </p>
+        <div class="status">
+            <span class="status-dot"></span>
+            Open to opportunities
+        </div>
 
         <h1>
-            Hi, I'm <span>Garvita.</span>
+
+            Hi, I'm
+            <span class="name-gradient">
+                Garvita.
+            </span>
+
             <br>
-            I build intelligent
-            <br>
-            <span class="gradient-text">things with code.</span>
+
+            I build
+
+            <span class="typing-container">
+                <span id="typing"></span>
+            </span>
+
         </h1>
 
         <p class="hero-description">
-            A developer exploring the intersection of
-            <strong>software development, artificial intelligence
-            and machine learning.</strong>
+
+            Developer exploring
+            <strong>Artificial Intelligence,
+            Machine Learning & Software Development.</strong>
+
+            I turn ideas and real-world problems into
+            technology-driven solutions.
+
         </p>
+
 
         <div class="hero-buttons">
 
-            <a href="#projects" class="btn primary-btn">
-                View My Work
+            <a href="#projects" class="btn primary-btn magnetic">
+                Explore My Work
                 <i class="fa-solid fa-arrow-right"></i>
             </a>
 
-            <a href="#contact" class="btn secondary-btn">
-                Let's Connect
+            <a href="#contact" class="btn secondary-btn magnetic">
+                Let's Talk
             </a>
 
         </div>
+
 
         <div class="social-links">
 
@@ -93,7 +121,7 @@
                 <i class="fa-brands fa-linkedin"></i>
             </a>
 
-            <a href="mailto:agarwalgarvita02@gmail.com">
+            <a href="mailto:your-agarwalgarvita02@gmail.com">
                 <i class="fa-solid fa-envelope"></i>
             </a>
 
@@ -102,49 +130,38 @@
     </div>
 
 
+    <!-- HERO VISUAL -->
+
     <div class="hero-visual">
 
-        <div class="glow"></div>
+        <div class="floating-badge badge-one">
+            <i class="fa-brands fa-python"></i>
+            Python
+        </div>
 
-        <div class="code-card">
+        <div class="floating-badge badge-two">
+            <i class="fa-solid fa-brain"></i>
+            AI / ML
+        </div>
 
-            <div class="code-header">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
+        <div class="floating-badge badge-three">
+            <i class="fa-solid fa-code"></i>
+            Developer
+        </div>
 
-            <div class="code-body">
 
-                <p>
-                    <span class="purple">class</span>
-                    <span class="blue">Developer</span>:
-                </p>
+        <div class="hero-circle">
 
-                <p class="indent">
-                    <span class="purple">def</span>
-                    <span class="green">__init__</span>(self):
-                </p>
+            <div class="circle-inner">
 
-                <p class="double-indent">
-                    self.name =
-                    <span class="orange">"Garvita"</span>
-                </p>
+                <span>&lt;</span>
 
-                <p class="double-indent">
-                    self.focus =
-                    <span class="orange">"AI/ML"</span>
-                </p>
+                <div>
+                    <strong>BUILD</strong>
+                    <small>CREATE • LEARN • SHIP</small>
+                </div>
 
-                <p class="double-indent">
-                    self.goal =
-                    <span class="orange">"Build"</span>
-                </p>
-
-                <p class="indent">
-                    <span class="purple">return</span>
-                    self.future
-                </p>
+                <span>/&gt;</span>
 
             </div>
 
@@ -157,33 +174,48 @@
 
 <!-- ================= ABOUT ================= -->
 
-<section class="section about" id="about">
+<section class="section" id="about">
 
-    <div class="section-heading">
-        <p class="section-number">01 — ABOUT</p>
-        <h2>More than just <span>code.</span></h2>
+    <div class="section-heading reveal">
+
+        <p class="section-number">
+            01 — ABOUT
+        </p>
+
+        <h2>
+            More than just
+            <span>code.</span>
+        </h2>
+
     </div>
+
 
     <div class="about-grid">
 
-        <div class="about-text">
+        <div class="about-text reveal">
 
             <p class="large-text">
-                I'm a developer who enjoys turning
-                <span>real-world problems</span> into
-                software solutions.
+
+                I enjoy turning
+                <span>real-world problems</span>
+                into meaningful software.
+
             </p>
 
             <p>
-                My journey started with software development and
-                gradually moved toward artificial intelligence,
-                machine learning and computer vision.
+
+                My journey started with software development
+                and gradually moved toward Artificial Intelligence,
+                Machine Learning and Computer Vision.
+
             </p>
 
             <p>
-                I enjoy learning by building — whether that's an
-                AI-powered application, a computer vision system,
-                or a web application with a useful purpose.
+
+                I learn by building — experimenting with ideas,
+                breaking things, fixing them and turning them
+                into working projects.
+
             </p>
 
         </div>
@@ -191,24 +223,55 @@
 
         <div class="about-stats">
 
-            <div class="stat-card">
-                <h3>06+</h3>
-                <p>Programming & Development Skills</p>
+            <div class="stat-card reveal">
+
+                <h3>
+                    <span class="counter" data-target="3">0</span>+
+                </h3>
+
+                <p>
+                    Major Projects
+                </p>
+
             </div>
 
-            <div class="stat-card">
-                <h3>03+</h3>
-                <p>Major Projects</p>
+
+            <div class="stat-card reveal">
+
+                <h3>
+                    <span class="counter" data-target="8">0</span>+
+                </h3>
+
+                <p>
+                    Technologies
+                </p>
+
             </div>
 
-            <div class="stat-card">
-                <h3>AI</h3>
-                <p>Current Focus</p>
+
+            <div class="stat-card reveal">
+
+                <h3>
+                    AI
+                </h3>
+
+                <p>
+                    Current Focus
+                </p>
+
             </div>
 
-            <div class="stat-card">
-                <h3>∞</h3>
-                <p>Things Still To Learn</p>
+
+            <div class="stat-card reveal">
+
+                <h3>
+                    ∞
+                </h3>
+
+                <p>
+                    Things To Learn
+                </p>
+
             </div>
 
         </div>
@@ -220,86 +283,110 @@
 
 <!-- ================= SKILLS ================= -->
 
-<section class="section skills" id="skills">
+<section class="section skills-section" id="skills">
 
-    <div class="section-heading">
-        <p class="section-number">02 — SKILLS</p>
-        <h2>My <span>toolbox.</span></h2>
+    <div class="section-heading reveal">
+
+        <p class="section-number">
+            02 — SKILLS
+        </p>
+
+        <h2>
+            My
+            <span>toolbox.</span>
+        </h2>
+
     </div>
 
 
     <div class="skills-grid">
 
-        <div class="skill-category">
+
+        <div class="skill-card reveal">
 
             <div class="skill-icon">
                 <i class="fa-solid fa-code"></i>
             </div>
 
-            <h3>Languages</h3>
+            <h3>
+                Languages
+            </h3>
 
             <div class="skill-list">
+
                 <span>C</span>
                 <span>C++</span>
                 <span>Java</span>
                 <span>Python</span>
                 <span>JavaScript</span>
+
             </div>
 
         </div>
 
 
-        <div class="skill-category">
+        <div class="skill-card reveal">
 
             <div class="skill-icon">
                 <i class="fa-solid fa-brain"></i>
             </div>
 
-            <h3>AI / ML</h3>
+            <h3>
+                AI / ML
+            </h3>
 
             <div class="skill-list">
+
                 <span>Machine Learning</span>
-                <span>Computer Vision</span>
                 <span>OpenCV</span>
                 <span>DeepFace</span>
-                <span>AI</span>
+                <span>Computer Vision</span>
+
             </div>
 
         </div>
 
 
-        <div class="skill-category">
+        <div class="skill-card reveal">
 
             <div class="skill-icon">
                 <i class="fa-solid fa-globe"></i>
             </div>
 
-            <h3>Web Development</h3>
+            <h3>
+                Web Development
+            </h3>
 
             <div class="skill-list">
+
                 <span>HTML</span>
                 <span>CSS</span>
                 <span>JavaScript</span>
-                <span>PHP</span>
                 <span>Flask</span>
+                <span>PHP</span>
+
             </div>
 
         </div>
 
 
-        <div class="skill-category">
+        <div class="skill-card reveal">
 
             <div class="skill-icon">
                 <i class="fa-solid fa-database"></i>
             </div>
 
-            <h3>Database & Tools</h3>
+            <h3>
+                Tools
+            </h3>
 
             <div class="skill-list">
+
                 <span>MySQL</span>
                 <span>Git</span>
                 <span>GitHub</span>
                 <span>VS Code</span>
+
             </div>
 
         </div>
@@ -311,165 +398,30 @@
 
 <!-- ================= PROJECTS ================= -->
 
-<section class="section projects" id="projects">
+<section class="section projects-section" id="projects">
 
-    <div class="section-heading">
-        <p class="section-number">03 — PROJECTS</p>
-        <h2>Things I've <span>built.</span></h2>
+    <div class="section-heading reveal">
+
+        <p class="section-number">
+            03 — PROJECTS
+        </p>
+
+        <h2>
+            Things I've
+            <span>built.</span>
+        </h2>
+
     </div>
 
 
     <div class="project-grid">
 
 
-        <!-- PROJECT 1 -->
+        <!-- CHURN -->
 
-        <article class="project-card featured">
+        <article class="project-card featured reveal">
 
-            <div class="project-top">
-
-                <div class="project-icon">
-                    <i class="fa-solid fa-face-smile"></i>
-                </div>
-
-                <div class="project-links">
-
-                    <a href="#" title="GitHub">
-                        <i class="fa-brands fa-github"></i>
-                    </a>
-
-                    <a href="#" title="Live Demo">
-                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                    </a>
-
-                </div>
-
-            </div>
-
-
-            <div class="project-content">
-
-                <p class="project-type">AI / COMPUTER VISION</p>
-
-                <h3>Expressionable AI</h3>
-
-                <p>
-                    A facial expression recognition system designed
-                    to identify human emotions using computer vision
-                    and deep learning techniques.
-                </p>
-
-                <div class="tech-stack">
-                    <span>Python</span>
-                    <span>OpenCV</span>
-                    <span>DeepFace</span>
-                    <span>Flask</span>
-                </div>
-
-            </div>
-
-        </article>
-
-
-        <!-- PROJECT 2 -->
-
-        <article class="project-card">
-
-            <div class="project-top">
-
-                <div class="project-icon">
-                    <i class="fa-solid fa-shield-halved"></i>
-                </div>
-
-                <div class="project-links">
-
-                    <a href="#">
-                        <i class="fa-brands fa-github"></i>
-                    </a>
-
-                    <a href="#">
-                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                    </a>
-
-                </div>
-
-            </div>
-
-
-            <div class="project-content">
-
-                <p class="project-type">AI / ML</p>
-
-                <h3>Crime Prediction & Emergency Response</h3>
-
-                <p>
-                    An AI-based system focused on crime prediction
-                    and improving emergency response using data-driven
-                    insights.
-                </p>
-
-                <div class="tech-stack">
-                    <span>Python</span>
-                    <span>Machine Learning</span>
-                    <span>Data Analysis</span>
-                </div>
-
-            </div>
-
-        </article>
-
-
-        <!-- PROJECT 3 -->
-
-        <article class="project-card">
-
-            <div class="project-top">
-
-                <div class="project-icon">
-                    <i class="fa-solid fa-trash-can"></i>
-                </div>
-
-                <div class="project-links">
-
-                    <a href="#">
-                        <i class="fa-brands fa-github"></i>
-                    </a>
-
-                    <a href="#">
-                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                    </a>
-
-                </div>
-
-            </div>
-
-
-            <div class="project-content">
-
-                <p class="project-type">WEB + COMPUTER VISION</p>
-
-                <h3>Smart Waste Reporting</h3>
-
-                <p>
-                    A platform designed to make reporting waste
-                    and environmental issues easier through a
-                    technology-driven reporting system.
-                </p>
-
-                <div class="tech-stack">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                    <span>OpenCV</span>
-                </div>
-
-            </div>
-
-        </article>
-
-        <!-- PROJECT 4 -->
-
-        <article class="project-card">
+            <div class="project-glow"></div>
 
             <div class="project-top">
 
@@ -479,11 +431,11 @@
 
                 <div class="project-links">
 
-                    <a href="YOUR_GITHUB_LINK" target="_blank">
+                    <a href="#" target="_blank">
                         <i class="fa-brands fa-github"></i>
                     </a>
 
-                    <a href="YOUR_DEMO_LINK" target="_blank">
+                    <a href="#" target="_blank">
                         <i class="fa-solid fa-arrow-up-right-from-square"></i>
                     </a>
 
@@ -503,16 +455,20 @@
                 </h3>
 
                 <p>
-                    An end-to-end machine learning system that predicts
-                    customer churn from demographic, service and billing
-                    information, helping identify customers at risk of leaving.
+
+                    An end-to-end machine learning system
+                    that predicts customers likely to leave
+                    a service and identifies high-risk customers.
+
                 </p>
 
                 <div class="tech-stack">
+
                     <span>Python</span>
                     <span>Pandas</span>
                     <span>Scikit-learn</span>
-                    <span>Machine Learning</span>
+                    <span>ML</span>
+
                 </div>
 
             </div>
@@ -520,83 +476,203 @@
         </article>
 
 
-    </div>
+        <!-- EXPRESSIONABLE -->
 
-</section>
+        <article class="project-card reveal">
+
+            <div class="project-top">
+
+                <div class="project-icon">
+                    <i class="fa-solid fa-face-smile"></i>
+                </div>
+
+                <div class="project-links">
+
+                    <a href="https://github.com/A-zbot/facial-project"
+                       target="_blank">
+
+                        <i class="fa-brands fa-github"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="project-content">
+
+                <p class="project-type">
+                    AI / COMPUTER VISION
+                </p>
+
+                <h3>
+                    Expressionable AI
+                </h3>
+
+                <p>
+
+                    A facial expression recognition
+                    system using computer vision and
+                    machine learning.
+
+                </p>
+
+                <div class="tech-stack">
+
+                    <span>Python</span>
+                    <span>OpenCV</span>
+                    <span>Flask</span>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- CRIME -->
+
+        <article class="project-card reveal">
+
+            <div class="project-top">
+
+                <div class="project-icon">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+
+                <div class="project-links">
+
+                    <a href="#" target="_blank">
+
+                        <i class="fa-brands fa-github"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="project-content">
+
+                <p class="project-type">
+                    AI / ML
+                </p>
+
+                <h3>
+                    Crime Prediction & Emergency Response
+                </h3>
+
+                <p>
+
+                    An AI-driven concept for predicting
+                    crime patterns and improving emergency
+                    response.
+
+                </p>
+
+                <div class="tech-stack">
+
+                    <span>Python</span>
+                    <span>Machine Learning</span>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </section>
 
 
 <!-- ================= JOURNEY ================= -->
 
-<section class="section journey" id="journey">
+<section class="section" id="journey">
 
-    <div class="section-heading">
-        <p class="section-number">04 — JOURNEY</p>
-        <h2>Where I've <span>been.</span></h2>
+    <div class="section-heading reveal">
+
+        <p class="section-number">
+            04 — JOURNEY
+        </p>
+
+        <h2>
+            Where I've
+            <span>been.</span>
+        </h2>
+
     </div>
 
 
     <div class="timeline">
 
 
-        <div class="timeline-item">
+        <div class="timeline-item reveal">
 
             <div class="timeline-dot"></div>
 
-            <div class="timeline-content">
+            <p class="timeline-date">
+                2023 — 2026
+            </p>
 
-                <p class="timeline-date">2023 — 2026</p>
+            <h3>
+                Bachelor's in Computer Applications
+            </h3>
 
-                <h3>Bachelor's in Computer Applications</h3>
+            <p>
 
-                <p>
-                    Built a foundation in programming, databases,
-                    software development and computer science.
-                </p>
+                Built a foundation in programming,
+                databases, software engineering and
+                computer science.
 
-            </div>
+            </p>
 
         </div>
 
 
-        <div class="timeline-item">
+        <div class="timeline-item reveal">
 
             <div class="timeline-dot"></div>
 
-            <div class="timeline-content">
+            <p class="timeline-date">
+                2025 — 2026
+            </p>
 
-                <p class="timeline-date">2025 — 2026</p>
+            <h3>
+                Exploring AI & Machine Learning
+            </h3>
 
-                <h3>Exploring AI & Machine Learning</h3>
+            <p>
 
-                <p>
-                    Started building projects involving Python,
-                    computer vision, machine learning and AI.
-                </p>
+                Started building projects around
+                Python, computer vision and machine learning.
 
-            </div>
+            </p>
 
         </div>
 
 
-        <div class="timeline-item">
+        <div class="timeline-item reveal">
 
             <div class="timeline-dot"></div>
 
-            <div class="timeline-content">
+            <p class="timeline-date">
+                NOW
+            </p>
 
-                <p class="timeline-date">NOW</p>
+            <h3>
+                Building What's Next
+            </h3>
 
-                <h3>Building What's Next</h3>
+            <p>
 
-                <p>
-                    Deepening my skills in software development,
-                    DSA, AI/ML and real-world problem solving.
-                </p>
+                Deepening my skills in DSA, AI/ML,
+                software development and real-world
+                problem solving.
 
-            </div>
+            </p>
 
         </div>
-
 
     </div>
 
@@ -605,13 +681,15 @@
 
 <!-- ================= CURRENTLY BUILDING ================= -->
 
-<section class="section currently">
+<section class="section currently-section">
 
-    <div class="currently-card">
+    <div class="currently-card reveal">
 
         <div>
 
-            <p class="section-number">CURRENTLY BUILDING</p>
+            <p class="section-number">
+                CURRENTLY BUILDING
+            </p>
 
             <h2>
                 Learning today.
@@ -619,19 +697,24 @@
             </h2>
 
             <p>
-                I'm currently focusing on becoming stronger at
-                programming fundamentals, DSA, Python,
-                machine learning and software development.
+
+                Currently focusing on programming fundamentals,
+                DSA, Python, machine learning and software
+                development.
+
             </p>
 
         </div>
 
+
         <div class="terminal">
 
             <div class="terminal-header">
+
                 <span></span>
                 <span></span>
                 <span></span>
+
             </div>
 
             <div class="terminal-body">
@@ -642,7 +725,7 @@
                 </p>
 
                 <p class="terminal-output">
-                    developer@garvita:~$ AI/ML
+                    garvita@developer:~$ AI/ML
                 </p>
 
                 <p>
@@ -652,6 +735,15 @@
 
                 <p class="terminal-output">
                     Python + DSA + Machine Learning
+                </p>
+
+                <p>
+                    <span class="green">$</span>
+                    status
+                </p>
+
+                <p class="terminal-output">
+                    building...
                 </p>
 
             </div>
@@ -665,11 +757,13 @@
 
 <!-- ================= CONTACT ================= -->
 
-<section class="section contact" id="contact">
+<section class="section contact-section" id="contact">
 
-    <div class="contact-container">
+    <div class="contact-container reveal">
 
-        <p class="section-number">05 — CONTACT</p>
+        <p class="section-number">
+            05 — CONTACT
+        </p>
 
         <h2>
             Let's build something
@@ -677,13 +771,14 @@
         </h2>
 
         <p>
-            I'm always interested in interesting projects,
-            collaborations, internships and opportunities
-            where I can learn and build.
+
+            Have an interesting idea, opportunity
+            or project?
+
         </p>
 
-        <a href="mailto:your-email@gmail.com"
-           class="btn primary-btn contact-btn">
+        <a href="mailto:your-agarwalgarvita02@gmail.com"
+           class="btn primary-btn magnetic">
 
             Say Hello
             <i class="fa-solid fa-arrow-right"></i>
@@ -709,11 +804,11 @@
 
     <div class="footer-social">
 
-        <a href="https://github.com/">
+        <a href="https://github.com/A-zbot">
             <i class="fa-brands fa-github"></i>
         </a>
 
-        <a href="https://linkedin.com/">
+        <a href="https://www.linkedin.com/in/garvita-agarwal-csz-/">
             <i class="fa-brands fa-linkedin"></i>
         </a>
 
